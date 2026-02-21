@@ -13,6 +13,7 @@ DIY flight-sim panels inspired by a 1982 Cessna 172. Hardware runs on a Raspberr
 - Flash the Pi Pico with [CircuitPython](https://circuitpython.org) (copy the UF2 to the board to mount `CIRCUITPY`).
 - Copy the contents of `firmware/` to the `CIRCUITPY` drive.
 - [`code.py`](firmware/code.py) configures inputs and updates the joystick report in real time via [`joystick_xl`](https://github.com/fasteddy516/CircuitPython_JoystickXL).
+- Print all parts from [`models`](models/) and mount the electronics on it.
 
 ## Author
 - Narcís Palomeras — [narcispr](https://github.com/narcispr)
@@ -21,4 +22,4 @@ DIY flight-sim panels inspired by a 1982 Cessna 172. Hardware runs on a Raspberr
 - Add the two optional boxes (AP K140 autopilot and Gyro/COM) described in [`electronics/README.md`](electronics/README.md).
 
 ## License
-This project is licensed under the MIT License (see `LICENSE`). Please keep the notice when you reuse or modify the code and designs.
+This project is licensed under the MIT License (see [`LICENSE`](./LICENSE)). Please keep the notice when you reuse or modify the code and designs.
